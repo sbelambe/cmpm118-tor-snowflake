@@ -1,0 +1,22 @@
+# macOS cruft
+.DS_Store
+
+# Logs & outputs
+snowflake-measure-*/
+*.log
+*.csv
+
+# Local config, tokens
+*.env
+*.local
+
+# Big/foreign repos (keep out of this repo)
+snowflake/
+snowbox/
+snowflake-webext/
+
+# Binaries
+*.exe
+*.out
+*.o
+*.bin
